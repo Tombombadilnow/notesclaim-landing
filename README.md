@@ -17,9 +17,9 @@ Push to GitHub, connect the repo in [Vercel](https://vercel.com/new). Auto-deplo
 
 ## Beta signup form
 
-The form at `#signup` POSTs to Formspree. Replace `YOUR_FORM_ID` in `app/page.tsx` with your real Formspree form ID (free tier: 50 submissions/mo at https://formspree.io).
+Beta signup is handled by the “Get beta access” email link in the `#join` section of `app/page.tsx`. The navigation and pricing calls to action link to this section.
 
-Alternative: swap for a Supabase `beta_signups` table + a `/api/signup` route.
+Clicking “Get beta access” opens the visitor’s email app with a message addressed to `techrunch@hotmail.com` and the subject `Beta access — NotesClaim`. The page does not submit a form or store signup details; no Formspree form ID or backend signup configuration is required. To change the recipient or subject, edit the `mailto:` link in `app/page.tsx`.
 
 ## Edit copy
 
